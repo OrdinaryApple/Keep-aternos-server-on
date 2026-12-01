@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Keep aternos server on
-// @version      V0.1
+// @version      V0.2
 // @description  keeps pressing the +1min button to keep the server on, also clicks away the ad blocker popup
 // @author       OrdinaryApple
 // @icon         https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.KobyOwFDe7SGXYfwPzXWdgAAAA%3Fpid%3DApi&f=1&ipt=f23ddf59cf8390e1090c2e19ba7e642eb8ef7da43291e7e781c2d445f18bc43c&ipo=images
